@@ -1,0 +1,1 @@
+Put each agency's licensed logo, favicon and photography here, then update paths in src/config/agency.config.js and the structured data files. The preview includes locally hosted Unsplash photography and a generated SVG favicon. Asset credits are in CREDITS.txt. Prefer optimized WebP or AVIF images for production.

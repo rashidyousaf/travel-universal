@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Preview: configure siteUrl and rebuild before production.

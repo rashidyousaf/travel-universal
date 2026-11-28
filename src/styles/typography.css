@@ -1,0 +1,229 @@
+/* Shared Tailwind v4 type tokens. Components use this scale at every breakpoint. */
+@theme {
+  --text-display: clamp(2.5rem, 4vw, 3.5rem);
+  --text-display--line-height: 1.18;
+  --text-section: clamp(2rem, 2.8vw, 2.5rem);
+  --text-section--line-height: 1.3;
+  --text-card: clamp(1.375rem, 1.8vw, 1.75rem);
+  --text-card--line-height: 1.35;
+  --text-item-title: 1.25rem;
+  --text-item-title--line-height: 1.4;
+  --text-subheading: 1.25rem;
+  --text-subheading--line-height: 1.4;
+  --text-body: 1.0625rem;
+  --text-body--line-height: 1.75;
+  --text-card-body: 1rem;
+  --text-card-body--line-height: 1.7;
+  --text-secondary: 0.9375rem;
+  --text-secondary--line-height: 1.65;
+  --text-label: 0.875rem;
+  --text-label--line-height: 1.5;
+  --text-caption: 0.8125rem;
+  --text-caption--line-height: 1.6;
+  --text-control: 1rem;
+  --text-control--line-height: 1.5;
+  --text-logo: 1.5rem;
+  --text-logo--line-height: 1.2;
+}
+
+body {
+  @apply text-body font-normal;
+}
+h1 {
+  @apply text-display font-semibold tracking-tight;
+}
+h2 {
+  @apply text-section font-semibold tracking-tight;
+}
+h3 {
+  @apply text-card font-semibold tracking-tight;
+}
+h4 {
+  @apply text-subheading font-semibold tracking-tight;
+  font-family: var(--headingFont), sans-serif;
+}
+p,
+.about-story > p {
+  @apply text-body;
+}
+strong {
+  @apply font-semibold;
+}
+small {
+  @apply text-caption;
+}
+
+.logo-type {
+  @apply text-logo font-semibold;
+  letter-spacing: -0.025em;
+}
+.logo-type small {
+  @apply text-caption font-medium;
+  letter-spacing: 0.12em;
+}
+.nav-links > a,
+.nav-dropdown > a,
+.dropdown-content > a {
+  @apply text-control font-medium;
+}
+.button,
+.header-cta,
+.hero-secondary,
+.text-link,
+.footer-chat {
+  @apply text-control font-semibold;
+}
+.topbar,
+.hero-scroll,
+.hero-index,
+.hero-location small,
+.booking-title small,
+.service-number,
+.package-top,
+.package-disclaimer,
+.package-card p.package-note,
+.image-note > span:last-child,
+.testimonial small,
+.demo-badge,
+.demo-disclaimer,
+.footer-contact small,
+.footer-bottom,
+.full-form .form-note {
+  @apply text-caption;
+}
+.eyebrow,
+.hero-eyebrow,
+.destination-content > span {
+  @apply text-label font-semibold;
+  letter-spacing: 0.08em;
+}
+.hero-trust,
+.hero-location strong,
+.destination-footnote,
+.package-duration,
+.package-card dl,
+.form-status,
+.contact-notice,
+.breadcrumbs,
+.whatsapp-float > span {
+  @apply text-secondary;
+}
+.hero-location strong,
+.booking-title > span,
+.trust-row strong,
+.testimonial strong,
+.contact-details strong {
+  @apply text-card-body font-semibold;
+}
+.trust-row small,
+.footer-tagline {
+  @apply text-secondary;
+}
+.hero h1,
+.page-banner h1,
+.not-found h1 {
+  @apply text-display font-semibold tracking-tight;
+}
+.hero-italic {
+  font-size: 1em;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+.hero-copy > p,
+.page-banner p,
+.why-copy .section-heading p,
+.cta-inner p,
+.section-heading p,
+.policy p {
+  @apply text-body;
+}
+.section-heading h2,
+.umrah-intro h2,
+.why-copy h2,
+.cta-inner h2,
+.contact-details h2,
+.destination-detail h2,
+.policy h2 {
+  @apply text-section font-semibold tracking-tight;
+}
+.destination-content h3,
+.package-card h3,
+.process-grid h3,
+.service-step h3,
+.journal-card h3 {
+  @apply text-card font-semibold tracking-tight;
+}
+.service-card h3,
+.why-items h3 {
+  @apply text-item-title font-semibold tracking-tight;
+}
+.service-card p,
+.destination-content p,
+.package-card > p,
+.package-card li,
+.why-items p,
+.process-grid p,
+.service-step p,
+.journal-card p,
+.testimonial blockquote,
+.umrah-intro p {
+  @apply text-card-body;
+}
+.package-bottom strong {
+  @apply text-card-body font-semibold;
+}
+.image-note strong {
+  @apply text-subheading;
+  font-weight: 400;
+}
+.process-number > span {
+  @apply text-section;
+}
+.service-step > span {
+  @apply text-card;
+}
+.avatar {
+  @apply text-secondary font-medium;
+}
+.footer-top h3 {
+  @apply text-subheading font-semibold tracking-normal;
+}
+.footer-brand p,
+.footer-top > div > a:not(.footer-chat),
+.footer-contact p,
+.contact-details > div:not(.contact-notice) {
+  @apply text-card-body;
+}
+.inquiry-form label > span {
+  @apply text-label font-medium;
+}
+.inquiry-form input,
+.inquiry-form select,
+.inquiry-form textarea {
+  @apply text-control;
+}
+.inquiry-form ::placeholder {
+  @apply text-secondary;
+  opacity: 1;
+}
+.note-spark {
+  font-size: 2.5625rem;
+  line-height: 1;
+}
+.cta-plane {
+  font-size: 15rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --text-display: clamp(2rem, 5vw, 2.375rem);
+    --text-section: clamp(1.625rem, 4.2vw, 2rem);
+    --text-card: 1.375rem;
+    --text-item-title: 1.125rem;
+    --text-body: 1rem;
+    --text-card-body: 0.9375rem;
+    --text-secondary: 0.875rem;
+    --text-subheading: 1.125rem;
+  }
+}
